@@ -1,0 +1,23 @@
+[
+  {
+    "agent": "intake",
+    "kind": "fact",
+    "topic": "refund policy",
+    "text": "Refunds over 50 dollars need manager approval.",
+    "at": "2026-12-27T12:48:19.425013+00:00"
+  },
+  {
+    "agent": "intake",
+    "kind": "fact",
+    "topic": "refund policy",
+    "text": "The customer was charged twice on 12 December.",
+    "at": "2026-12-27T12:48:19.425479+00:00"
+  },
+  {
+    "agent": "planner",
+    "kind": "decision",
+    "topic": "refund policy",
+    "text": "Plan for refund policy based on shared facts: Refunds over 50 dollars need manager approval.; The customer was charged twice on 12 December.",
+    "at": "2026-12-27T12:48:19.425676+00:00"
+  }
+]
